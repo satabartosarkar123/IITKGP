@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-11-10T06:13:40 IST" name="Default suite" finished-at="2024-11-10T06:14:22 IST" duration-ms="41169">
+    <groups>
+    </groups>
+    <test started-at="2024-11-10T06:13:40 IST" name="Default test" finished-at="2024-11-10T06:14:22 IST" duration-ms="41169">
+      <class name="appTests.NetMonitorLogs">
+        <test-method is-config="true" signature="initializeTest()[pri:0, instance:appTests.NetMonitorLogs@4466af20]" started-at="2024-11-10T06:13:41 IST" name="initializeTest" finished-at="2024-11-10T06:13:41 IST" duration-ms="323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeTest -->
+        <test-method is-config="true" signature="setAppCapabilites()[pri:0, instance:appTests.NetMonitorLogs@4466af20]" started-at="2024-11-10T06:13:41 IST" name="setAppCapabilites" finished-at="2024-11-10T06:13:41 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setAppCapabilites -->
+        <test-method signature="launchNetworkCellInfoLite()[pri:0, instance:appTests.NetMonitorLogs@4466af20]" started-at="2024-11-10T06:13:41 IST" name="launchNetworkCellInfoLite" finished-at="2024-11-10T06:13:53 IST" duration-ms="11700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchNetworkCellInfoLite -->
+        <test-method signature="savePreviousLogs()[pri:1, instance:appTests.NetMonitorLogs@4466af20]" started-at="2024-11-10T06:13:53 IST" name="savePreviousLogs" finished-at="2024-11-10T06:14:18 IST" depends-on-methods="appTests.NetMonitorLogs.launchNetworkCellInfoLite" duration-ms="25357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- savePreviousLogs -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:appTests.NetMonitorLogs@4466af20]" started-at="2024-11-10T06:14:18 IST" name="quitDriver" finished-at="2024-11-10T06:14:22 IST" duration-ms="3344" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+        <test-method is-config="true" signature="noteTime()[pri:0, instance:appTests.NetMonitorLogs@4466af20]" started-at="2024-11-10T06:14:22 IST" name="noteTime" finished-at="2024-11-10T06:14:22 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- noteTime -->
+      </class> <!-- appTests.NetMonitorLogs -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

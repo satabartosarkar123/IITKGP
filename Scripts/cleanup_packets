@@ -1,0 +1,18 @@
+#!/bin/bash
+
+# Directory to check (modify this to your directory)
+DIR="/home/jetson/5G_test_workspace/5GTestApp/CapturedPackets/Youtube"
+
+# Check if directory exists
+if [ -d "$DIR" ]; then
+  echo "Directory found: $DIR"
+
+  # Delete all files and directories except .tar.gz
+  find "$DIR" -type f ! -name "*.tar.gz" -exec rm -f {} \;  # Delete non-tar.gz files
+  find "$DIR" -type d ! -name "$(basename $DIR)" -exec rm -rf {} \;  # Delete non-tar.gz directories
+
+  echo "Non-tar.gz files and directories have been deleted."
+else
+  echo "Directory $DIR does not exist."
+  exit 1
+fi

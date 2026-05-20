@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="TestSuite" time="406.366" tests="23" errors="0" skipped="10" failures="4">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/jetson/5G_test_workspace/5GTestApp/target/test-classes:/home/jetson/5G_test_workspace/5GTestApp/target/classes:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar:/home/jetson/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar:/home/jetson/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/home/jetson/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar:/home/jetson/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar:/home/jetson/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar:/home/jetson/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar:/home/jetson/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar:/home/jetson/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar:/home/jetson/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar:/home/jetson/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar:/home/jetson/.m2/repository/io/appium/java-client/7.4.1/java-client-7.4.1.jar:/home/jetson/.m2/repository/com/google/code/gson/gson/2.8.6/gson-2.8.6.jar:/home/jetson/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/jetson/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/jetson/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/jetson/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/jetson/.m2/repository/cglib/cglib/3.3.0/cglib-3.3.0.jar:/home/jetson/.m2/repository/org/ow2/asm/asm/7.1/asm-7.1.jar:/home/jetson/.m2/repository/commons-validator/commons-validator/1.7/commons-validator-1.7.jar:/home/jetson/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar:/home/jetson/.m2/repository/commons-digester/commons-digester/2.1/commons-digester-2.1.jar:/home/jetson/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar:/home/jetson/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/home/jetson/.m2/repository/commons-io/commons-io/2.8.0/commons-io-2.8.0.jar:/home/jetson/.m2/repository/org/springframework/spring-context/5.3.1/spring-context-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-aop/5.3.1/spring-aop-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-beans/5.3.1/spring-beans-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-core/5.3.1/spring-core-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-jcl/5.3.1/spring-jcl-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-expression/5.3.1/spring-expression-5.3.1.jar:/home/jetson/.m2/repository/org/aspectj/aspectjweaver/1.9.6/aspectjweaver-1.9.6.jar:/home/jetson/.m2/repository/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.jar:/home/jetson/.m2/repository/org/slf4j/slf4j-simple/2.0.0/slf4j-simple-2.0.0.jar:/home/jetson/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/jetson/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/jetson/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/jetson/.m2/repository/org/json/json/20240303/json-20240303.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-arm64/lib"/>
+    <property name="sun.java.command" value="/home/jetson/5G_test_workspace/5GTestApp/target/surefire/surefirebooter2443925095040319315.jar /home/jetson/5G_test_workspace/5GTestApp/target/surefire 2025-04-22T14-20-06_618-jvmRun1 surefire9112150157142450157tmp surefire_0493668955706169044tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/jetson/5G_test_workspace/5GTestApp/target/test-classes:/home/jetson/5G_test_workspace/5GTestApp/target/classes:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-java/3.141.59/selenium-java-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-api/3.141.59/selenium-api-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/3.141.59/selenium-chrome-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/3.141.59/selenium-edge-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/3.141.59/selenium-firefox-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/3.141.59/selenium-ie-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-opera-driver/3.141.59/selenium-opera-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/3.141.59/selenium-remote-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/3.141.59/selenium-safari-driver-3.141.59.jar:/home/jetson/.m2/repository/org/seleniumhq/selenium/selenium-support/3.141.59/selenium-support-3.141.59.jar:/home/jetson/.m2/repository/net/bytebuddy/byte-buddy/1.8.15/byte-buddy-1.8.15.jar:/home/jetson/.m2/repository/org/apache/commons/commons-exec/1.3/commons-exec-1.3.jar:/home/jetson/.m2/repository/com/google/guava/guava/25.0-jre/guava-25.0-jre.jar:/home/jetson/.m2/repository/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar:/home/jetson/.m2/repository/org/checkerframework/checker-compat-qual/2.0.0/checker-compat-qual-2.0.0.jar:/home/jetson/.m2/repository/com/google/errorprone/error_prone_annotations/2.1.3/error_prone_annotations-2.1.3.jar:/home/jetson/.m2/repository/com/google/j2objc/j2objc-annotations/1.1/j2objc-annotations-1.1.jar:/home/jetson/.m2/repository/org/codehaus/mojo/animal-sniffer-annotations/1.14/animal-sniffer-annotations-1.14.jar:/home/jetson/.m2/repository/com/squareup/okhttp3/okhttp/3.11.0/okhttp-3.11.0.jar:/home/jetson/.m2/repository/com/squareup/okio/okio/1.14.0/okio-1.14.0.jar:/home/jetson/.m2/repository/io/appium/java-client/7.4.1/java-client-7.4.1.jar:/home/jetson/.m2/repository/com/google/code/gson/gson/2.8.6/gson-2.8.6.jar:/home/jetson/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/jetson/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/jetson/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/jetson/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/jetson/.m2/repository/cglib/cglib/3.3.0/cglib-3.3.0.jar:/home/jetson/.m2/repository/org/ow2/asm/asm/7.1/asm-7.1.jar:/home/jetson/.m2/repository/commons-validator/commons-validator/1.7/commons-validator-1.7.jar:/home/jetson/.m2/repository/commons-beanutils/commons-beanutils/1.9.4/commons-beanutils-1.9.4.jar:/home/jetson/.m2/repository/commons-digester/commons-digester/2.1/commons-digester-2.1.jar:/home/jetson/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar:/home/jetson/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/home/jetson/.m2/repository/commons-io/commons-io/2.8.0/commons-io-2.8.0.jar:/home/jetson/.m2/repository/org/springframework/spring-context/5.3.1/spring-context-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-aop/5.3.1/spring-aop-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-beans/5.3.1/spring-beans-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-core/5.3.1/spring-core-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-jcl/5.3.1/spring-jcl-5.3.1.jar:/home/jetson/.m2/repository/org/springframework/spring-expression/5.3.1/spring-expression-5.3.1.jar:/home/jetson/.m2/repository/org/aspectj/aspectjweaver/1.9.6/aspectjweaver-1.9.6.jar:/home/jetson/.m2/repository/org/slf4j/slf4j-api/1.7.30/slf4j-api-1.7.30.jar:/home/jetson/.m2/repository/org/slf4j/slf4j-simple/2.0.0/slf4j-simple-2.0.0.jar:/home/jetson/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/jetson/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/jetson/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/jetson/.m2/repository/org/json/json/20240303/json-20240303.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/jetson"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="/usr/lib/jvm/java-21-openjdk-arm64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/jetson/5G_test_workspace/5GTestApp"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/home/jetson/5G_test_workspace/5GTestApp/target/surefire/surefirebooter2443925095040319315.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.6+7-Ubuntu-120.04.1"/>
+    <property name="user.name" value="jetson"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="4.9.253"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/jetson/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-21"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="21.0.6"/>
+    <property name="user.dir" value="/home/jetson/5G_test_workspace/5GTestApp"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/aarch64-linux-gnu/jni:/lib/aarch64-linux-gnu:/usr/lib/aarch64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="21.0.6+7-Ubuntu-120.04.1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="launchNetworkCellInfoLite" classname="appTests.PhysicalLayerLogs" time="8.361"/>
+  <testcase name="savePreviousLogs" classname="appTests.PhysicalLayerLogs" time="7.126"/>
+  <testcase name="launchNetworkCellInfoLite" classname="appTests.NetworkCellInfoLiteTest" time="8.501"/>
+  <testcase name="getPhysicalParameters" classname="appTests.NetworkCellInfoLiteTest" time="21.971"/>
+  <testcase name="getNetworkParameters" classname="appTests.NetworkCellInfoLiteTest" time="55.264">
+    <failure message="An element could not be located on the page using the given search parameters.&#10;For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html&#10;Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;&#10;System info: host: &apos;nano&apos;, ip: &apos;127.0.1.1&apos;, os.name: &apos;Linux&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;4.9.253&apos;, java.version: &apos;21.0.6&apos;&#10;Driver info: io.appium.java_client.android.AndroidDriver&#10;Capabilities {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}&#10;Session ID: 101bbee2-5488-4523-9f06-f4832b21294c&#10;*** Element info: {Using=id, value=com.wilysis.cellinfolite:id/download_tv}" type="org.openqa.selenium.NoSuchElementException">org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 101bbee2-5488-4523-9f06-f4832b21294c
+*** Element info: {Using=id, value=com.wilysis.cellinfolite:id/download_tv}
+	at appTests.NetworkCellInfoLiteTest.getNetworkParameters(NetworkCellInfoLiteTest.java:67)
+</failure>
+    <system-out><![CDATA[Error in getting network parameters: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 101bbee2-5488-4523-9f06-f4832b21294c
+*** Element info: {Using=id, value=com.wilysis.cellinfolite:id/download_tv}
+]]></system-out>
+  </testcase>
+  <testcase name="launchYoutube" classname="appTests.YoutubeShortsTest" time="8.312"/>
+  <testcase name="openShorts" classname="appTests.YoutubeShortsTest" time="2.63"/>
+  <testcase name="getStats" classname="appTests.YoutubeShortsTest" time="39.53"/>
+  <testcase name="sendPing" classname="appTests.YoutubeTest" time="56.556">
+    <failure message="JSON does not allow non-finite numbers." type="org.json.JSONException">org.json.JSONException: JSON does not allow non-finite numbers.
+	at appTests.YoutubeTest.sendPing(YoutubeTest.java:32)
+</failure>
+    <system-out><![CDATA[Data logged for app: YoutubeShortsTestResults
+Time taken for entire test: 62418 milliseconds
+Broadcasting: Intent { act=io.appium.settings.location flg=0x400000 cmp=io.appium.settings/.receivers.LocationInfoReceiver }
+Broadcast completed: result=-1, data="22.3094131 87.3033572 7.5999999"
+Latitide : 22.3094131 Longitude : 87.3033572 Altitude : 7.5999999
+Pinging youtube.com...
+PING youtube.com (142.250.195.46) 56(84) bytes of data.
+64 bytes from maa03s37-in-f14.1e100.net (142.250.195.46): icmp_seq=5 ttl=59 time=53.5 ms
+TTL: 59 | Time: 53.5 ms
+
+--- youtube.com ping statistics ---
+5 packets transmitted, 1 received, 80% packet loss, time 4077ms
+rtt min/avg/max/mdev = 53.584/53.584/53.584/0.000 ms
+jitter: NaN
+]]></system-out>
+  </testcase>
+  <testcase name="launchYoutube" classname="appTests.YoutubeTest" time="0">
+    <skipped message="JSON does not allow non-finite numbers."/>
+  </testcase>
+  <testcase name="searchVideo" classname="appTests.YoutubeTest" time="0">
+    <skipped message="Method appTests.YoutubeTest.searchVideo() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods &#10;[appTests.YoutubeTest.launchYoutube() on instance appTests.YoutubeTest@6af93788]"/>
+  </testcase>
+  <testcase name="playVideo" classname="appTests.YoutubeTest" time="0">
+    <skipped message="Method appTests.YoutubeTest.playVideo() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods &#10;[appTests.YoutubeTest.searchVideo() on instance appTests.YoutubeTest@6af93788]"/>
+  </testcase>
+  <testcase name="getStats" classname="appTests.YoutubeTest" time="0">
+    <skipped message="Method appTests.YoutubeTest.getStats() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods &#10;[appTests.YoutubeTest.playVideo() on instance appTests.YoutubeTest@6af93788]"/>
+  </testcase>
+  <testcase name="quitDriver" classname="appTests.YoutubeTest" time="0">
+    <skipped/>
+  </testcase>
+  <testcase name="noteTime" classname="appTests.YoutubeTest" time="0">
+    <skipped/>
+  </testcase>
+  <testcase name="launchAmazon" classname="appTests.AmazonTest" time="9.273"/>
+  <testcase name="searchProduct" classname="appTests.AmazonTest" time="63.36">
+    <failure message="Expected condition failed: waiting for visibility of element located by By.AndroidUIAutomator: new UiSelector().textContains(&quot;Prime&quot;); (tried for 60 second(s) with 500 milliseconds interval)" type="org.openqa.selenium.TimeoutException">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.AndroidUIAutomator: new UiSelector().textContains("Prime"); (tried for 60 second(s) with 500 milliseconds interval)
+	at appTests.AmazonTest.searchProduct(AmazonTest.java:81)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.amazon.mShop.android.ho..., appPackage: in.amazon.mShop.android.sho..., autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.amazon.mShop.android.ho..., appPackage: in.amazon.mShop.android.sho..., autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: c1a1372e-f165-4650-ae92-33e5ca0e8f69
+*** Element info: {Using=-android uiautomator, value=new UiSelector().textContains("Prime");}
+	at appTests.AmazonTest.searchProduct(AmazonTest.java:81)
+</failure>
+    <system-out><![CDATA[Broadcasting: Intent { act=io.appium.settings.location flg=0x400000 cmp=io.appium.settings/.receivers.LocationInfoReceiver }
+Broadcast completed: result=-1, data="22.3094466 87.3034138 7.5999999"
+Latitide : 22.3094466 Longitude : 87.3034138 Altitude : 7.5999999
+Error in searching a product: Expected condition failed: waiting for visibility of element located by By.AndroidUIAutomator: new UiSelector().textContains("Prime"); (tried for 60 second(s) with 500 milliseconds interval)
+]]></system-out>
+  </testcase>
+  <testcase name="selectProduct" classname="appTests.AmazonTest" time="0">
+    <skipped message="Method appTests.AmazonTest.selectProduct() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods &#10;[appTests.AmazonTest.searchProduct() on instance appTests.AmazonTest@ef9296d]"/>
+  </testcase>
+  <testcase name="addToCart" classname="appTests.AmazonTest" time="0">
+    <skipped message="Method appTests.AmazonTest.addToCart() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods &#10;[appTests.AmazonTest.selectProduct() on instance appTests.AmazonTest@ef9296d]"/>
+  </testcase>
+  <testcase name="openCart" classname="appTests.AmazonTest" time="0">
+    <skipped message="Method appTests.AmazonTest.openCart() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods &#10;[appTests.AmazonTest.addToCart() on instance appTests.AmazonTest@ef9296d]"/>
+  </testcase>
+  <testcase name="removeProduct" classname="appTests.AmazonTest" time="0">
+    <skipped message="Method appTests.AmazonTest.removeProduct() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods &#10;[appTests.AmazonTest.openCart() on instance appTests.AmazonTest@ef9296d]"/>
+  </testcase>
+  <testcase name="launchNetworkCellInfoLite" classname="appTests.NetMonitorLogs" time="9.596"/>
+  <testcase name="savePreviousLogs" classname="appTests.NetMonitorLogs" time="130.237">
+    <failure message="Expected condition failed: waiting for visibility of element located by By.id: android:id/button1 (tried for 120 second(s) with 500 milliseconds interval)" type="org.openqa.selenium.TimeoutException">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: android:id/button1 (tried for 120 second(s) with 500 milliseconds interval)
+	at appTests.NetMonitorLogs.savePreviousLogs(NetMonitorLogs.java:96)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.parizene.netmonitor.ui...., appPackage: com.parizene.netmonitor, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.parizene.netmonitor.ui...., appPackage: com.parizene.netmonitor, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 6513df83-1fe3-47e0-a835-05679c42b9f3
+*** Element info: {Using=id, value=android:id/button1}
+	at appTests.NetMonitorLogs.savePreviousLogs(NetMonitorLogs.java:96)
+</failure>
+    <system-out><![CDATA[Error in saving previous logs: Expected condition failed: waiting for visibility of element located by By.id: android:id/button1 (tried for 120 second(s) with 500 milliseconds interval)
+]]></system-out>
+  </testcase>
+</testsuite>

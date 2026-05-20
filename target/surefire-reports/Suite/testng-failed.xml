@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Test(failed)" verbose="0">
+    <classes>
+      <class name="appTests.NetworkCellInfoLiteTest">
+        <methods>
+          <include name="initializeTest"/>
+          <include name="getPhysicalParameters"/>
+          <include name="setAppCapabilites"/>
+          <include name="getNetworkParameters"/>
+          <include name="quitDriver"/>
+          <include name="launchNetworkCellInfoLite"/>
+          <include name="noteTime"/>
+        </methods>
+      </class> <!-- appTests.NetworkCellInfoLiteTest -->
+      <class name="appTests.AmazonTest">
+        <methods>
+          <include name="initializeTest"/>
+          <include name="selectProduct"/>
+          <include name="openCart"/>
+          <include name="removeProduct"/>
+          <include name="quitDriver"/>
+          <include name="addToCart"/>
+          <include name="sendPing"/>
+          <include name="launchAmazon"/>
+          <include name="noteTime"/>
+          <include name="searchProduct"/>
+        </methods>
+      </class> <!-- appTests.AmazonTest -->
+      <class name="appTests.YoutubeTest">
+        <methods>
+          <include name="getStats"/>
+          <include name="initializeTest"/>
+          <include name="sendPing"/>
+          <include name="launchYoutube"/>
+          <include name="playVideo"/>
+          <include name="quitDriver"/>
+          <include name="noteTime"/>
+          <include name="searchVideo"/>
+        </methods>
+      </class> <!-- appTests.YoutubeTest -->
+      <class name="appTests.NetMonitorLogs">
+        <methods>
+          <include name="initializeTest"/>
+          <include name="quitDriver"/>
+          <include name="savePreviousLogs"/>
+          <include name="noteTime"/>
+          <include name="launchNetworkCellInfoLite"/>
+          <include name="setAppCapabilites"/>
+        </methods>
+      </class> <!-- appTests.NetMonitorLogs -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

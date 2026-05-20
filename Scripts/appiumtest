@@ -1,0 +1,15 @@
+#!/bin/bash
+
+#UDID="d3f6c9de"
+#until adb devices | grep -q "$UDID"; do
+#  echo "Waiting for device with UDID $UDID..."
+#  sleep 5
+#done
+
+until curl -s http://127.0.0.1:4723/wd/hub > /dev/null; do
+  echo "Waiting for Appium server..."
+  sleep 5
+done
+
+cd /home/jetson/5G_test_workspace/5GTestApp
+mvn test

@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="20" passed="9" failed="3" skipped="8">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-04-22T14:20:09 IST" name="Suite" finished-at="2025-04-22T14:26:53 IST" duration-ms="404638">
+    <groups>
+    </groups>
+    <test started-at="2025-04-22T14:20:09 IST" name="Test" finished-at="2025-04-22T14:26:53 IST" duration-ms="404638">
+      <class name="appTests.YoutubeTest">
+        <test-method is-config="true" signature="initializeTest()[pri:0, instance:appTests.YoutubeTest@6af93788]" started-at="2025-04-22T14:22:55 IST" name="initializeTest" finished-at="2025-04-22T14:22:56 IST" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeTest -->
+        <test-method is-config="true" signature="sendPing()[pri:0, instance:appTests.YoutubeTest@6af93788]" started-at="2025-04-22T14:22:56 IST" name="sendPing" finished-at="2025-04-22T14:23:10 IST" duration-ms="14136" status="FAIL">
+          <exception class="org.json.JSONException">
+            <message>
+              <![CDATA[JSON does not allow non-finite numbers.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.json.JSONException: JSON does not allow non-finite numbers.
+at org.json.JSONObject.testValidity(JSONObject.java:2550)
+at org.json.JSONObject.put(JSONObject.java:2089)
+at org.json.JSONObject.put(JSONObject.java:1996)
+at appTests.BaseTestClass.capturePingData(BaseTestClass.java:159)
+at appTests.YoutubeTest.sendPing(YoutubeTest.java:32)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.json.JSONException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sendPing -->
+        <test-method signature="launchYoutube()[pri:0, instance:appTests.YoutubeTest@6af93788]" started-at="2025-04-22T14:23:10 IST" name="launchYoutube" finished-at="2025-04-22T14:23:10 IST" duration-ms="0" status="SKIP">
+          <exception class="org.json.JSONException">
+            <message>
+              <![CDATA[JSON does not allow non-finite numbers.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.json.JSONException: JSON does not allow non-finite numbers.
+at org.json.JSONObject.testValidity(JSONObject.java:2550)
+at org.json.JSONObject.put(JSONObject.java:2089)
+at org.json.JSONObject.put(JSONObject.java:1996)
+at appTests.BaseTestClass.capturePingData(BaseTestClass.java:159)
+at appTests.YoutubeTest.sendPing(YoutubeTest.java:32)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:188)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.json.JSONException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchYoutube -->
+        <test-method signature="searchVideo()[pri:1, instance:appTests.YoutubeTest@6af93788]" started-at="2025-04-22T14:23:10 IST" name="searchVideo" finished-at="2025-04-22T14:23:10 IST" depends-on-methods="appTests.YoutubeTest.launchYoutube" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method appTests.YoutubeTest.searchVideo() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods 
+[appTests.YoutubeTest.launchYoutube() on instance appTests.YoutubeTest@6af93788]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method appTests.YoutubeTest.searchVideo() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods 
+[appTests.YoutubeTest.launchYoutube() on instance appTests.YoutubeTest@6af93788]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchVideo -->
+        <test-method signature="playVideo()[pri:2, instance:appTests.YoutubeTest@6af93788]" started-at="2025-04-22T14:23:10 IST" name="playVideo" finished-at="2025-04-22T14:23:10 IST" depends-on-methods="appTests.YoutubeTest.searchVideo" duration-ms="1" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method appTests.YoutubeTest.playVideo() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods 
+[appTests.YoutubeTest.searchVideo() on instance appTests.YoutubeTest@6af93788]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method appTests.YoutubeTest.playVideo() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods 
+[appTests.YoutubeTest.searchVideo() on instance appTests.YoutubeTest@6af93788]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- playVideo -->
+        <test-method signature="getStats()[pri:3, instance:appTests.YoutubeTest@6af93788]" started-at="2025-04-22T14:23:10 IST" name="getStats" finished-at="2025-04-22T14:23:10 IST" depends-on-methods="appTests.YoutubeTest.playVideo" duration-ms="1" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method appTests.YoutubeTest.getStats() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods 
+[appTests.YoutubeTest.playVideo() on instance appTests.YoutubeTest@6af93788]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method appTests.YoutubeTest.getStats() on instance appTests.YoutubeTest@6af93788 depends on not successfully finished methods 
+[appTests.YoutubeTest.playVideo() on instance appTests.YoutubeTest@6af93788]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getStats -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:appTests.YoutubeTest@6af93788]" started-at="2025-04-22T14:23:10 IST" name="quitDriver" finished-at="2025-04-22T14:23:10 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+        <test-method is-config="true" signature="noteTime()[pri:0, instance:appTests.YoutubeTest@6af93788]" started-at="2025-04-22T14:23:10 IST" name="noteTime" finished-at="2025-04-22T14:23:10 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- noteTime -->
+      </class> <!-- appTests.YoutubeTest -->
+      <class name="appTests.PhysicalLayerLogs">
+        <test-method is-config="true" signature="initializeTest()[pri:0, instance:appTests.PhysicalLayerLogs@7f552bd3]" started-at="2025-04-22T14:20:09 IST" name="initializeTest" finished-at="2025-04-22T14:20:09 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeTest -->
+        <test-method is-config="true" signature="setAppCapabilites()[pri:0, instance:appTests.PhysicalLayerLogs@7f552bd3]" started-at="2025-04-22T14:20:09 IST" name="setAppCapabilites" finished-at="2025-04-22T14:20:09 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setAppCapabilites -->
+        <test-method signature="launchNetworkCellInfoLite()[pri:0, instance:appTests.PhysicalLayerLogs@7f552bd3]" started-at="2025-04-22T14:20:09 IST" name="launchNetworkCellInfoLite" finished-at="2025-04-22T14:20:17 IST" duration-ms="8359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchNetworkCellInfoLite -->
+        <test-method signature="savePreviousLogs()[pri:1, instance:appTests.PhysicalLayerLogs@7f552bd3]" started-at="2025-04-22T14:20:17 IST" name="savePreviousLogs" finished-at="2025-04-22T14:20:24 IST" depends-on-methods="appTests.PhysicalLayerLogs.launchNetworkCellInfoLite" duration-ms="7127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- savePreviousLogs -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:appTests.PhysicalLayerLogs@7f552bd3]" started-at="2025-04-22T14:20:24 IST" name="quitDriver" finished-at="2025-04-22T14:20:24 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+        <test-method is-config="true" signature="noteTime()[pri:0, instance:appTests.PhysicalLayerLogs@7f552bd3]" started-at="2025-04-22T14:20:24 IST" name="noteTime" finished-at="2025-04-22T14:20:24 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- noteTime -->
+      </class> <!-- appTests.PhysicalLayerLogs -->
+      <class name="appTests.NetMonitorLogs">
+        <test-method is-config="true" signature="initializeTest()[pri:0, instance:appTests.NetMonitorLogs@36c88a32]" started-at="2025-04-22T14:24:30 IST" name="initializeTest" finished-at="2025-04-22T14:24:31 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeTest -->
+        <test-method is-config="true" signature="setAppCapabilites()[pri:0, instance:appTests.NetMonitorLogs@36c88a32]" started-at="2025-04-22T14:24:31 IST" name="setAppCapabilites" finished-at="2025-04-22T14:24:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setAppCapabilites -->
+        <test-method signature="launchNetworkCellInfoLite()[pri:0, instance:appTests.NetMonitorLogs@36c88a32]" started-at="2025-04-22T14:24:31 IST" name="launchNetworkCellInfoLite" finished-at="2025-04-22T14:24:40 IST" duration-ms="9596" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchNetworkCellInfoLite -->
+        <test-method signature="savePreviousLogs()[pri:1, instance:appTests.NetMonitorLogs@36c88a32]" started-at="2025-04-22T14:24:40 IST" name="savePreviousLogs" finished-at="2025-04-22T14:26:50 IST" depends-on-methods="appTests.NetMonitorLogs.launchNetworkCellInfoLite" duration-ms="130235" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.id: android:id/button1 (tried for 120 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: android:id/button1 (tried for 120 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+at appTests.NetMonitorLogs.savePreviousLogs(NetMonitorLogs.java:96)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+Caused by: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.parizene.netmonitor.ui...., appPackage: com.parizene.netmonitor, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.parizene.netmonitor.ui...., appPackage: com.parizene.netmonitor, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 6513df83-1fe3-47e0-a835-05679c42b9f3
+*** Element info: {Using=id, value=android:id/button1}
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:247)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at io.appium.java_client.DefaultGenericMobileDriver.execute(DefaultGenericMobileDriver.java:41)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.execute(AndroidDriver.java:1)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+at io.appium.java_client.DefaultGenericMobileDriver.findElement(DefaultGenericMobileDriver.java:61)
+at io.appium.java_client.AppiumDriver.findElement(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.findElement(AndroidDriver.java:1)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementById(RemoteWebDriver.java:372)
+at io.appium.java_client.DefaultGenericMobileDriver.findElementById(DefaultGenericMobileDriver.java:69)
+at io.appium.java_client.AppiumDriver.findElementById(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.findElementById(AndroidDriver.java:1)
+at org.openqa.selenium.By$ById.findElement(By.java:188)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+at io.appium.java_client.DefaultGenericMobileDriver.findElement(DefaultGenericMobileDriver.java:57)
+at io.appium.java_client.AppiumDriver.findElement(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.findElement(AndroidDriver.java:1)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:205)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:201)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+... 31 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- savePreviousLogs -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:appTests.NetMonitorLogs@36c88a32]" started-at="2025-04-22T14:26:50 IST" name="quitDriver" finished-at="2025-04-22T14:26:53 IST" duration-ms="2805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+        <test-method is-config="true" signature="noteTime()[pri:0, instance:appTests.NetMonitorLogs@36c88a32]" started-at="2025-04-22T14:26:53 IST" name="noteTime" finished-at="2025-04-22T14:26:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- noteTime -->
+      </class> <!-- appTests.NetMonitorLogs -->
+      <class name="appTests.NetworkCellInfoLiteTest">
+        <test-method is-config="true" signature="initializeTest()[pri:0, instance:appTests.NetworkCellInfoLiteTest@1b1473ab]" started-at="2025-04-22T14:20:24 IST" name="initializeTest" finished-at="2025-04-22T14:20:24 IST" duration-ms="78" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeTest -->
+        <test-method is-config="true" signature="setAppCapabilites()[pri:0, instance:appTests.NetworkCellInfoLiteTest@1b1473ab]" started-at="2025-04-22T14:20:24 IST" name="setAppCapabilites" finished-at="2025-04-22T14:20:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setAppCapabilites -->
+        <test-method signature="launchNetworkCellInfoLite()[pri:0, instance:appTests.NetworkCellInfoLiteTest@1b1473ab]" started-at="2025-04-22T14:20:24 IST" name="launchNetworkCellInfoLite" finished-at="2025-04-22T14:20:33 IST" duration-ms="8500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchNetworkCellInfoLite -->
+        <test-method signature="getPhysicalParameters()[pri:1, instance:appTests.NetworkCellInfoLiteTest@1b1473ab]" started-at="2025-04-22T14:20:33 IST" name="getPhysicalParameters" finished-at="2025-04-22T14:20:55 IST" depends-on-methods="appTests.NetworkCellInfoLiteTest.launchNetworkCellInfoLite" duration-ms="21969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getPhysicalParameters -->
+        <test-method signature="getNetworkParameters()[pri:2, instance:appTests.NetworkCellInfoLiteTest@1b1473ab]" started-at="2025-04-22T14:20:55 IST" name="getNetworkParameters" finished-at="2025-04-22T14:21:50 IST" depends-on-methods="appTests.NetworkCellInfoLiteTest.getPhysicalParameters" duration-ms="55228" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 101bbee2-5488-4523-9f06-f4832b21294c
+*** Element info: {Using=id, value=com.wilysis.cellinfolite:id/download_tv}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 101bbee2-5488-4523-9f06-f4832b21294c
+*** Element info: {Using=id, value=com.wilysis.cellinfolite:id/download_tv}
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:247)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at io.appium.java_client.DefaultGenericMobileDriver.execute(DefaultGenericMobileDriver.java:41)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.execute(AndroidDriver.java:1)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+at io.appium.java_client.DefaultGenericMobileDriver.findElement(DefaultGenericMobileDriver.java:61)
+at io.appium.java_client.AppiumDriver.findElement(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.findElement(AndroidDriver.java:1)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementById(RemoteWebDriver.java:372)
+at io.appium.java_client.DefaultGenericMobileDriver.findElementById(DefaultGenericMobileDriver.java:69)
+at io.appium.java_client.AppiumDriver.findElementById(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.findElementById(AndroidDriver.java:1)
+at org.openqa.selenium.By$ById.findElement(By.java:188)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+at io.appium.java_client.DefaultGenericMobileDriver.findElement(DefaultGenericMobileDriver.java:57)
+at io.appium.java_client.AppiumDriver.findElement(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.findElement(AndroidDriver.java:1)
+at appTests.NetworkCellInfoLiteTest.getNetworkParameters(NetworkCellInfoLiteTest.java:67)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getNetworkParameters -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:appTests.NetworkCellInfoLiteTest@1b1473ab]" started-at="2025-04-22T14:21:50 IST" name="quitDriver" finished-at="2025-04-22T14:21:53 IST" duration-ms="2798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+        <test-method is-config="true" signature="noteTime()[pri:0, instance:appTests.NetworkCellInfoLiteTest@1b1473ab]" started-at="2025-04-22T14:21:53 IST" name="noteTime" finished-at="2025-04-22T14:21:53 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- noteTime -->
+      </class> <!-- appTests.NetworkCellInfoLiteTest -->
+      <class name="appTests.AmazonTest">
+        <test-method is-config="true" signature="initializeTest()[pri:0, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:23:10 IST" name="initializeTest" finished-at="2025-04-22T14:23:10 IST" duration-ms="129" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeTest -->
+        <test-method is-config="true" signature="sendPing()[pri:0, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:23:10 IST" name="sendPing" finished-at="2025-04-22T14:23:15 IST" duration-ms="4985" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sendPing -->
+        <test-method signature="launchAmazon()[pri:0, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:23:15 IST" name="launchAmazon" finished-at="2025-04-22T14:23:24 IST" duration-ms="9276" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchAmazon -->
+        <test-method signature="searchProduct()[pri:1, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:23:24 IST" name="searchProduct" finished-at="2025-04-22T14:24:28 IST" depends-on-methods="appTests.AmazonTest.launchAmazon" duration-ms="63359" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.AndroidUIAutomator: new UiSelector().textContains("Prime"); (tried for 60 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.AndroidUIAutomator: new UiSelector().textContains("Prime"); (tried for 60 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+at appTests.AmazonTest.searchProduct(AmazonTest.java:81)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+Caused by: org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.amazon.mShop.android.ho..., appPackage: in.amazon.mShop.android.sho..., autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.amazon.mShop.android.ho..., appPackage: in.amazon.mShop.android.sho..., autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: c1a1372e-f165-4650-ae92-33e5ca0e8f69
+*** Element info: {Using=-android uiautomator, value=new UiSelector().textContains("Prime");}
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:247)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+at io.appium.java_client.DefaultGenericMobileDriver.execute(DefaultGenericMobileDriver.java:41)
+at io.appium.java_client.AppiumDriver.execute(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.execute(AndroidDriver.java:1)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+at io.appium.java_client.DefaultGenericMobileDriver.findElement(DefaultGenericMobileDriver.java:61)
+at io.appium.java_client.AppiumDriver.findElement(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.findElement(AndroidDriver.java:1)
+at io.appium.java_client.FindsByAndroidUIAutomator.findElementByAndroidUIAutomator(FindsByAndroidUIAutomator.java:38)
+at io.appium.java_client.MobileBy$ByAndroidUIAutomator.findElement(MobileBy.java:220)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+at io.appium.java_client.DefaultGenericMobileDriver.findElement(DefaultGenericMobileDriver.java:57)
+at io.appium.java_client.AppiumDriver.findElement(AppiumDriver.java:1)
+at io.appium.java_client.android.AndroidDriver.findElement(AndroidDriver.java:1)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:205)
+at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:201)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+... 31 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+        <test-method signature="selectProduct()[pri:2, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:24:28 IST" name="selectProduct" finished-at="2025-04-22T14:24:28 IST" depends-on-methods="appTests.AmazonTest.searchProduct" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method appTests.AmazonTest.selectProduct() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods 
+[appTests.AmazonTest.searchProduct() on instance appTests.AmazonTest@ef9296d]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method appTests.AmazonTest.selectProduct() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods 
+[appTests.AmazonTest.searchProduct() on instance appTests.AmazonTest@ef9296d]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectProduct -->
+        <test-method signature="addToCart()[pri:3, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:24:28 IST" name="addToCart" finished-at="2025-04-22T14:24:28 IST" depends-on-methods="appTests.AmazonTest.selectProduct" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method appTests.AmazonTest.addToCart() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods 
+[appTests.AmazonTest.selectProduct() on instance appTests.AmazonTest@ef9296d]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method appTests.AmazonTest.addToCart() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods 
+[appTests.AmazonTest.selectProduct() on instance appTests.AmazonTest@ef9296d]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCart -->
+        <test-method signature="openCart()[pri:4, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:24:28 IST" name="openCart" finished-at="2025-04-22T14:24:28 IST" depends-on-methods="appTests.AmazonTest.addToCart" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method appTests.AmazonTest.openCart() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods 
+[appTests.AmazonTest.addToCart() on instance appTests.AmazonTest@ef9296d]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method appTests.AmazonTest.openCart() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods 
+[appTests.AmazonTest.addToCart() on instance appTests.AmazonTest@ef9296d]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCart -->
+        <test-method signature="removeProduct()[pri:5, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:24:28 IST" name="removeProduct" finished-at="2025-04-22T14:24:28 IST" depends-on-methods="appTests.AmazonTest.openCart" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method appTests.AmazonTest.removeProduct() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods 
+[appTests.AmazonTest.openCart() on instance appTests.AmazonTest@ef9296d]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method appTests.AmazonTest.removeProduct() on instance appTests.AmazonTest@ef9296d depends on not successfully finished methods 
+[appTests.AmazonTest.openCart() on instance appTests.AmazonTest@ef9296d]
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:159)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeProduct -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:24:28 IST" name="quitDriver" finished-at="2025-04-22T14:24:30 IST" duration-ms="2902" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+        <test-method is-config="true" signature="noteTime()[pri:0, instance:appTests.AmazonTest@ef9296d]" started-at="2025-04-22T14:24:30 IST" name="noteTime" finished-at="2025-04-22T14:24:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- noteTime -->
+      </class> <!-- appTests.AmazonTest -->
+      <class name="appTests.YoutubeShortsTest">
+        <test-method is-config="true" signature="initializeTest()[pri:0, instance:appTests.YoutubeShortsTest@2f7c2f4f]" started-at="2025-04-22T14:21:53 IST" name="initializeTest" finished-at="2025-04-22T14:21:53 IST" duration-ms="150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeTest -->
+        <test-method is-config="true" signature="sendPing()[pri:0, instance:appTests.YoutubeShortsTest@2f7c2f4f]" started-at="2025-04-22T14:21:53 IST" name="sendPing" finished-at="2025-04-22T14:22:02 IST" duration-ms="9149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sendPing -->
+        <test-method signature="launchYoutube()[pri:0, instance:appTests.YoutubeShortsTest@2f7c2f4f]" started-at="2025-04-22T14:22:02 IST" name="launchYoutube" finished-at="2025-04-22T14:22:11 IST" duration-ms="8312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchYoutube -->
+        <test-method signature="openShorts()[pri:1, instance:appTests.YoutubeShortsTest@2f7c2f4f]" started-at="2025-04-22T14:22:11 IST" name="openShorts" finished-at="2025-04-22T14:22:13 IST" depends-on-methods="appTests.YoutubeShortsTest.launchYoutube" duration-ms="2630" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openShorts -->
+        <test-method signature="getStats()[pri:2, instance:appTests.YoutubeShortsTest@2f7c2f4f]" started-at="2025-04-22T14:22:13 IST" name="getStats" finished-at="2025-04-22T14:22:53 IST" depends-on-methods="appTests.YoutubeShortsTest.openShorts" duration-ms="39522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getStats -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:appTests.YoutubeShortsTest@2f7c2f4f]" started-at="2025-04-22T14:22:53 IST" name="quitDriver" finished-at="2025-04-22T14:22:55 IST" duration-ms="2783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+        <test-method is-config="true" signature="noteTime()[pri:0, instance:appTests.YoutubeShortsTest@2f7c2f4f]" started-at="2025-04-22T14:22:55 IST" name="noteTime" finished-at="2025-04-22T14:22:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- noteTime -->
+      </class> <!-- appTests.YoutubeShortsTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

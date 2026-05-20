@@ -1,0 +1,4 @@
+# add the following to 'sudoers' file (accessed by command 'sudo visudo')
+jetson ALL=(ALL) NOPASSWD: /bin/systemctl start appium.service, /bin/systemctl stop appium.service, /bin/systemctl restart appium.service
+jetson ALL=(ALL) NOPASSWD: /usr/sbin/tcpdump
+jetson ALL=(ALL) NOPASSWD: /bin/date

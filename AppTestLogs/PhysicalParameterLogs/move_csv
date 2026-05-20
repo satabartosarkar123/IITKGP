@@ -1,0 +1,4 @@
+for file in $(adb shell ls /storage/emulated/0/Download/*.csv); do
+  adb pull "$file" ./
+  adb shell rm "$file"
+done

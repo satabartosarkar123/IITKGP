@@ -1,0 +1,364 @@
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T21:45:31.701855468"
+    },
+    "launchData": {
+        "responseTime": 85745,
+        "status": "success"
+    },
+    "openCartData": {
+        "responseTime": 2737,
+        "status": "success"
+    },
+    "removeProductData": {
+        "error": "For input string: \"Cart\"",
+        "status": "failed"
+    },
+    "searchData": {
+        "metadata": {
+            "location": {
+                "altitude": "13.5000010",
+                "latitude": "22.3218694",
+                "status": "success",
+                "longitude": "87.3029479"
+            },
+            "time": "2025-04-26T21:47:52.219509409"
+        },
+        "responseTime": 8146,
+        "status": "success"
+    },
+    "selectProductData": {
+        "metadata": {
+            "location": {
+                "altitude": "13.5000010",
+                "latitude": "22.3218694",
+                "status": "success",
+                "longitude": "87.3029479"
+            },
+            "time": "2025-04-26T21:48:00.374417858"
+        },
+        "responseTime": 2514,
+        "status": "success"
+    },
+    "addToCartData": {
+        "responseTime": 5580,
+        "status": "success"
+    },
+    "pingData": {
+        "maxRTT": "384.110",
+        "jitter": 4,
+        "avgRTT": "377.347",
+        "minRTT": "370.434",
+        "avgTTL": 238
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T21:53:34.823706648"
+    },
+    "launchData": {
+        "responseTime": 38886,
+        "status": "success"
+    },
+    "openCartData": {
+        "responseTime": 35200,
+        "status": "success"
+    },
+    "removeProductData": {
+        "responseTime": 4988,
+        "status": "success"
+    },
+    "searchData": {
+        "responseTime": 2797,
+        "status": "success"
+    },
+    "selectProductData": {
+        "responseTime": 2299,
+        "status": "success"
+    },
+    "addToCartData": {
+        "responseTime": 5129,
+        "status": "success"
+    },
+    "pingData": {
+        "maxRTT": "207.745",
+        "jitter": 12.25,
+        "avgRTT": "170.326",
+        "minRTT": "158.008",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T21:56:23.905871796"
+    },
+    "launchData": {
+        "responseTime": 38577,
+        "status": "success"
+    },
+    "openCartData": {
+        "responseTime": 2136,
+        "status": "success"
+    },
+    "removeProductData": {
+        "error": "For input string: \"Cart\"",
+        "status": "failed"
+    },
+    "searchData": {
+        "responseTime": 4081,
+        "status": "success"
+    },
+    "selectProductData": {
+        "responseTime": 3541,
+        "status": "success"
+    },
+    "addToCartData": {
+        "responseTime": 4951,
+        "status": "success"
+    },
+    "pingData": {
+        "maxRTT": "174.535",
+        "jitter": 11,
+        "avgRTT": "155.793",
+        "minRTT": "130.786",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T22:22:49.685140786"
+    },
+    "launchData": {
+        "responseTime": 51566,
+        "status": "success"
+    },
+    "openCartData": {
+        "responseTime": 13773,
+        "status": "success"
+    },
+    "removeProductData": {
+        "error": "For input string: \"Cart\"",
+        "status": "failed"
+    },
+    "searchData": {
+        "responseTime": 4984,
+        "status": "success"
+    },
+    "selectProductData": {
+        "responseTime": 3620,
+        "status": "success"
+    },
+    "addToCartData": {
+        "responseTime": 5025,
+        "status": "success"
+    },
+    "pingData": {
+        "maxRTT": "153.681",
+        "jitter": 13.725000000000001,
+        "avgRTT": "113.150",
+        "minRTT": "98.107",
+        "avgTTL": 55
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T22:27:30.140894424"
+    },
+    "launchData": {
+        "responseTime": 12630,
+        "status": "success"
+    },
+    "searchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.AndroidUIAutomator: new UiSelector().description(\"Sort By\") (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "391.319",
+        "jitter": 131,
+        "avgRTT": "227.236",
+        "minRTT": "113.457",
+        "avgTTL": 55
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T22:31:04.952829754"
+    },
+    "launchData": {
+        "responseTime": 12118,
+        "status": "success"
+    },
+    "openCartData": {
+        "responseTime": 6003,
+        "status": "success"
+    },
+    "removeProductData": {
+        "responseTime": 3420,
+        "status": "success"
+    },
+    "searchData": {
+        "responseTime": 2789,
+        "status": "success"
+    },
+    "selectProductData": {
+        "responseTime": 2628,
+        "status": "success"
+    },
+    "addToCartData": {
+        "responseTime": 5154,
+        "status": "success"
+    },
+    "pingData": {
+        "maxRTT": "235.552",
+        "jitter": 41,
+        "avgRTT": "158.868",
+        "minRTT": "108.059",
+        "avgTTL": 55
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T22:36:21.367804420"
+    },
+    "launchData": {
+        "responseTime": 12543,
+        "status": "success"
+    },
+    "openCartData": {
+        "responseTime": 3382,
+        "status": "success"
+    },
+    "removeProductData": {
+        "responseTime": 3289,
+        "status": "success"
+    },
+    "searchData": {
+        "responseTime": 3196,
+        "status": "success"
+    },
+    "selectProductData": {
+        "responseTime": 2396,
+        "status": "success"
+    },
+    "addToCartData": {
+        "responseTime": 4956,
+        "status": "success"
+    },
+    "pingData": {
+        "maxRTT": "153.410",
+        "jitter": 13.25,
+        "avgRTT": "114.871",
+        "minRTT": "100.593",
+        "avgTTL": 55
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T22:40:11.162494311"
+    },
+    "launchData": {
+        "responseTime": 14146,
+        "status": "success"
+    },
+    "searchData": {
+        "error": "An unknown server-side error occurred while processing the command. Original error: Could not proxy command to the remote server. Original error: socket hang up\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'\nDriver info: io.appium.java_client.android.AndroidDriver\nCapabilities {appActivity: com.flipkart.android.Splash..., appPackage: com.flipkart.android, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.flipkart.android.Splash..., appPackage: com.flipkart.android, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}\nSession ID: 79bc6730-07cd-4585-9e1b-90f78ac166f1",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "140.943",
+        "jitter": 26.775000000000002,
+        "avgRTT": "100.821",
+        "minRTT": "79.362",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "13.5000010",
+            "latitude": "22.3218694",
+            "status": "success",
+            "longitude": "87.3029479"
+        },
+        "timestamp": "2025-04-26T22:40:29.008616679"
+    },
+    "launchData": {
+        "responseTime": 13410,
+        "status": "success"
+    },
+    "openCartData": {
+        "responseTime": 5828,
+        "status": "success"
+    },
+    "removeProductData": {
+        "responseTime": 3233,
+        "status": "success"
+    },
+    "searchData": {
+        "responseTime": 3209,
+        "status": "success"
+    },
+    "selectProductData": {
+        "responseTime": 2438,
+        "status": "success"
+    },
+    "addToCartData": {
+        "responseTime": 5465,
+        "status": "success"
+    },
+    "pingData": {
+        "maxRTT": "179.097",
+        "jitter": 21.2,
+        "avgRTT": "130.349",
+        "minRTT": "96.295",
+        "avgTTL": 54
+    }
+}

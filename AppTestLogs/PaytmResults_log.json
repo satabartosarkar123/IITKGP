@@ -1,0 +1,168 @@
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219318",
+            "status": "success",
+            "longitude": "87.3029136"
+        },
+        "timestamp": "2025-02-09T20:39:39.340540153"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.id: net.one97.paytm:id/hero_item (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "130.154",
+        "avgRTT": "119.836",
+        "minRTT": "90.117",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219416",
+            "status": "success",
+            "longitude": "87.3029260"
+        },
+        "timestamp": "2025-02-09T21:09:22.755107879"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.id: net.one97.paytm:id/hero_item (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "149.651",
+        "avgRTT": "127.616",
+        "minRTT": "101.034",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219350",
+            "status": "success",
+            "longitude": "87.3029320"
+        },
+        "timestamp": "2025-02-09T21:40:19.678831042"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.id: net.one97.paytm:id/hero_item (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "113.852",
+        "avgRTT": "105.928",
+        "minRTT": "87.698",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219398",
+            "status": "success",
+            "longitude": "87.3029193"
+        },
+        "timestamp": "2025-02-09T22:12:16.992981054"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.id: net.one97.paytm:id/hero_item (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "115.438",
+        "avgRTT": "107.329",
+        "minRTT": "88.427",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219323",
+            "status": "success",
+            "longitude": "87.3029021"
+        },
+        "timestamp": "2025-02-09T22:39:02.306937989"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.id: net.one97.paytm:id/hero_item (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "148.691",
+        "avgRTT": "120.028",
+        "minRTT": "110.446",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219373",
+            "status": "success",
+            "longitude": "87.3029352"
+        },
+        "timestamp": "2025-02-09T23:11:37.634750156"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.id: net.one97.paytm:id/hero_item (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "135.892",
+        "avgRTT": "115.975",
+        "minRTT": "106.368",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219244",
+            "status": "success",
+            "longitude": "87.3029215"
+        },
+        "timestamp": "2025-02-09T23:38:05.287990429"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.id: net.one97.paytm:id/hero_item (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "153.630",
+        "avgRTT": "125.241",
+        "minRTT": "106.769",
+        "avgTTL": 54
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219349",
+            "status": "success",
+            "longitude": "87.3029167"
+        },
+        "timestamp": "2025-02-10T00:05:53.845758058"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.id: net.one97.paytm:id/hero_item (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "116.516",
+        "avgRTT": "113.326",
+        "minRTT": "109.314",
+        "avgTTL": 54
+    }
+}

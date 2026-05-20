@@ -1,0 +1,3402 @@
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219145",
+            "status": "success",
+            "longitude": "87.3029030"
+        },
+        "timestamp": "2025-02-09T20:40:52.606998216"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.035",
+        "avgRTT": "72.379",
+        "minRTT": "68.974",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218724",
+            "status": "success",
+            "longitude": "87.3029281"
+        },
+        "timestamp": "2025-02-09T21:10:36.522423137"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "109.007",
+        "avgRTT": "79.535",
+        "minRTT": "66.838",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219208",
+            "status": "success",
+            "longitude": "87.3029078"
+        },
+        "timestamp": "2025-02-09T21:41:32.076631831"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "69.984",
+        "avgRTT": "67.199",
+        "minRTT": "63.517",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219234",
+            "status": "success",
+            "longitude": "87.3029154"
+        },
+        "timestamp": "2025-02-09T22:13:29.538875163"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "189.241",
+        "avgRTT": "104.586",
+        "minRTT": "68.511",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219351",
+            "status": "success",
+            "longitude": "87.3029381"
+        },
+        "timestamp": "2025-02-09T22:40:15.947539808"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "146.448",
+        "avgRTT": "98.797",
+        "minRTT": "67.517",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219006",
+            "status": "success",
+            "longitude": "87.3029584"
+        },
+        "timestamp": "2025-02-09T23:12:51.397008403"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "116.334",
+        "avgRTT": "83.730",
+        "minRTT": "68.500",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219128",
+            "status": "success",
+            "longitude": "87.3029549"
+        },
+        "timestamp": "2025-02-09T23:39:18.742255005"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "271.267",
+        "avgRTT": "144.329",
+        "minRTT": "107.374",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219020",
+            "status": "success",
+            "longitude": "87.3029385"
+        },
+        "timestamp": "2025-02-10T00:07:08.268564217"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.633",
+        "avgRTT": "72.394",
+        "minRTT": "68.167",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218772",
+            "status": "success",
+            "longitude": "87.3029507"
+        },
+        "timestamp": "2025-02-10T00:40:17.965212249"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.919",
+        "avgRTT": "72.879",
+        "minRTT": "69.231",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218896",
+            "status": "success",
+            "longitude": "87.3029123"
+        },
+        "timestamp": "2025-02-10T01:10:21.853695478"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "232.600",
+        "avgRTT": "151.002",
+        "minRTT": "76.867",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "18.9000015",
+            "latitude": "22.3218781",
+            "status": "success",
+            "longitude": "87.3029378"
+        },
+        "timestamp": "2025-02-10T01:43:15.112152879"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "276.105",
+        "avgRTT": "127.695",
+        "minRTT": "50.989",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218717",
+            "status": "success",
+            "longitude": "87.3029494"
+        },
+        "timestamp": "2025-02-10T02:12:10.121078992"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "298.804",
+        "avgRTT": "197.597",
+        "minRTT": "66.631",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218691",
+            "status": "success",
+            "longitude": "87.3029294"
+        },
+        "timestamp": "2025-02-10T02:41:37.264541352"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "137.346",
+        "avgRTT": "89.533",
+        "minRTT": "57.252",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218607",
+            "status": "success",
+            "longitude": "87.3029423"
+        },
+        "timestamp": "2025-02-10T03:04:29.458208166"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "149.848",
+        "avgRTT": "86.654",
+        "minRTT": "48.923",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218646",
+            "status": "success",
+            "longitude": "87.3029285"
+        },
+        "timestamp": "2025-02-10T03:41:07.765565327"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "149.538",
+        "avgRTT": "95.414",
+        "minRTT": "46.253",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218494",
+            "status": "success",
+            "longitude": "87.3029323"
+        },
+        "timestamp": "2025-02-10T04:13:34.515366166"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "78.001",
+        "avgRTT": "73.879",
+        "minRTT": "67.569",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "18.9000015",
+            "latitude": "22.3218847",
+            "status": "success",
+            "longitude": "87.3029633"
+        },
+        "timestamp": "2025-02-10T04:41:24.314104783"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "189.505",
+        "avgRTT": "114.424",
+        "minRTT": "50.443",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219126",
+            "status": "success",
+            "longitude": "87.3029355"
+        },
+        "timestamp": "2025-02-10T05:11:30.681440778"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "74.045",
+        "avgRTT": "70.700",
+        "minRTT": "67.229",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.9000015",
+            "latitude": "22.3218759",
+            "status": "success",
+            "longitude": "87.3029389"
+        },
+        "timestamp": "2025-02-10T05:42:59.975761575"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "69.331",
+        "avgRTT": "61.132",
+        "minRTT": "54.289",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218723",
+            "status": "success",
+            "longitude": "87.3029570"
+        },
+        "timestamp": "2025-02-10T06:09:12.192711002"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "88.956",
+        "avgRTT": "68.572",
+        "minRTT": "47.557",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218816",
+            "status": "success",
+            "longitude": "87.3029150"
+        },
+        "timestamp": "2025-02-10T06:39:21.746696213"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "82.673",
+        "avgRTT": "74.817",
+        "minRTT": "70.192",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218649",
+            "status": "success",
+            "longitude": "87.3029439"
+        },
+        "timestamp": "2025-02-10T07:10:32.201752107"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "78.747",
+        "avgRTT": "64.309",
+        "minRTT": "43.301",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218859",
+            "status": "success",
+            "longitude": "87.3029348"
+        },
+        "timestamp": "2025-02-10T07:40:40.477762533"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "71.905",
+        "avgRTT": "66.428",
+        "minRTT": "57.546",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218343",
+            "status": "success",
+            "longitude": "87.3029229"
+        },
+        "timestamp": "2025-02-10T08:07:10.348825838"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.120",
+        "avgRTT": "73.235",
+        "minRTT": "69.824",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218690",
+            "status": "success",
+            "longitude": "87.3029241"
+        },
+        "timestamp": "2025-02-10T08:40:46.740999453"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.853",
+        "avgRTT": "73.169",
+        "minRTT": "68.408",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218851",
+            "status": "success",
+            "longitude": "87.3029401"
+        },
+        "timestamp": "2025-02-10T09:11:13.509132057"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "74.821",
+        "avgRTT": "67.215",
+        "minRTT": "47.943",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218824",
+            "status": "success",
+            "longitude": "87.3029194"
+        },
+        "timestamp": "2025-02-10T09:37:59.998019708"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.855",
+        "avgRTT": "69.321",
+        "minRTT": "60.742",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219108",
+            "status": "success",
+            "longitude": "87.3029128"
+        },
+        "timestamp": "2025-02-10T10:13:31.276828886"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.195",
+        "avgRTT": "73.165",
+        "minRTT": "64.794",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "18.9000015",
+            "latitude": "22.3218733",
+            "status": "success",
+            "longitude": "87.3029072"
+        },
+        "timestamp": "2025-02-10T10:40:01.881955734"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.726",
+        "avgRTT": "73.568",
+        "minRTT": "69.481",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218846",
+            "status": "success",
+            "longitude": "87.3029272"
+        },
+        "timestamp": "2025-02-10T11:10:03.031315330"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "118.174",
+        "avgRTT": "87.850",
+        "minRTT": "68.250",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219009",
+            "status": "success",
+            "longitude": "87.3029101"
+        },
+        "timestamp": "2025-02-10T11:37:28.989631035"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.217",
+        "avgRTT": "56.898",
+        "minRTT": "42.273",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218814",
+            "status": "success",
+            "longitude": "87.3028937"
+        },
+        "timestamp": "2025-02-10T12:08:00.296545966"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "83.855",
+        "avgRTT": "75.336",
+        "minRTT": "70.227",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218895",
+            "status": "success",
+            "longitude": "87.3029224"
+        },
+        "timestamp": "2025-02-10T12:41:40.464451629"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.534",
+        "avgRTT": "71.241",
+        "minRTT": "65.851",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219251",
+            "status": "success",
+            "longitude": "87.3029095"
+        },
+        "timestamp": "2025-02-10T13:12:36.612849701"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "84.666",
+        "avgRTT": "64.697",
+        "minRTT": "53.223",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218689",
+            "status": "success",
+            "longitude": "87.3029159"
+        },
+        "timestamp": "2025-02-10T13:38:19.355442989"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.835",
+        "avgRTT": "72.213",
+        "minRTT": "64.244",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218640",
+            "status": "success",
+            "longitude": "87.3029063"
+        },
+        "timestamp": "2025-02-10T14:10:27.159791817"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "115.836",
+        "avgRTT": "81.775",
+        "minRTT": "70.232",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218473",
+            "status": "success",
+            "longitude": "87.3028857"
+        },
+        "timestamp": "2025-02-10T14:37:01.625956773"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "74.012",
+        "avgRTT": "70.386",
+        "minRTT": "66.718",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218615",
+            "status": "success",
+            "longitude": "87.3028757"
+        },
+        "timestamp": "2025-02-10T15:07:47.980480897"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "83.862",
+        "avgRTT": "77.351",
+        "minRTT": "71.494",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218643",
+            "status": "success",
+            "longitude": "87.3029266"
+        },
+        "timestamp": "2025-02-20T17:42:05.897422063"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "70.816",
+        "avgRTT": "68.903",
+        "minRTT": "66.009",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218755",
+            "status": "success",
+            "longitude": "87.3029050"
+        },
+        "timestamp": "2025-02-21T14:12:04.650483698"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "117.605",
+        "avgRTT": "82.439",
+        "minRTT": "66.078",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.1000004",
+            "latitude": "22.3218648",
+            "status": "success",
+            "longitude": "87.3028818"
+        },
+        "timestamp": "2025-02-21T14:34:23.320454027"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "111.217",
+        "avgRTT": "88.536",
+        "minRTT": "72.017",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3216612",
+            "status": "success",
+            "longitude": "87.3029219"
+        },
+        "timestamp": "2025-02-21T14:52:47.518619658"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "93.924",
+        "avgRTT": "81.161",
+        "minRTT": "53.094",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.1000004",
+            "latitude": "22.3218514",
+            "status": "success",
+            "longitude": "87.3028660"
+        },
+        "timestamp": "2025-02-21T15:13:45.134312524"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "117.565",
+        "avgRTT": "82.939",
+        "minRTT": "70.461",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218896",
+            "status": "success",
+            "longitude": "87.3028866"
+        },
+        "timestamp": "2025-02-21T15:33:24.859412720"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.257",
+        "avgRTT": "74.061",
+        "minRTT": "70.983",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218895",
+            "status": "success",
+            "longitude": "87.3028807"
+        },
+        "timestamp": "2025-02-21T15:54:36.644280486"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "153.446",
+        "avgRTT": "88.094",
+        "minRTT": "65.727",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218992",
+            "status": "success",
+            "longitude": "87.3029152"
+        },
+        "timestamp": "2025-02-21T16:11:45.837853962"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.637",
+        "avgRTT": "74.327",
+        "minRTT": "70.603",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219289",
+            "status": "success",
+            "longitude": "87.3028997"
+        },
+        "timestamp": "2025-02-21T16:55:35.278402140"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.547",
+        "avgRTT": "72.277",
+        "minRTT": "67.092",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219008",
+            "status": "success",
+            "longitude": "87.3029153"
+        },
+        "timestamp": "2025-02-21T17:14:03.152694119"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "97.564",
+        "avgRTT": "79.788",
+        "minRTT": "67.040",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219021",
+            "status": "success",
+            "longitude": "87.3029260"
+        },
+        "timestamp": "2025-02-21T17:33:29.411903758"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.808",
+        "avgRTT": "73.959",
+        "minRTT": "68.886",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219241",
+            "status": "success",
+            "longitude": "87.3029050"
+        },
+        "timestamp": "2025-02-21T17:51:17.665409601"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "96.426",
+        "avgRTT": "68.520",
+        "minRTT": "55.889",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219330",
+            "status": "success",
+            "longitude": "87.3029311"
+        },
+        "timestamp": "2025-02-21T18:13:31.797747761"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "86.735",
+        "avgRTT": "81.797",
+        "minRTT": "76.030",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219057",
+            "status": "success",
+            "longitude": "87.3029405"
+        },
+        "timestamp": "2025-02-21T18:33:14.829427109"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "148.678",
+        "avgRTT": "87.527",
+        "minRTT": "65.161",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218703",
+            "status": "success",
+            "longitude": "87.3029363"
+        },
+        "timestamp": "2025-02-21T18:47:53.963384467"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.251",
+        "avgRTT": "72.513",
+        "minRTT": "67.838",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219033",
+            "status": "success",
+            "longitude": "87.3029361"
+        },
+        "timestamp": "2025-02-21T19:13:42.330377300"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.909",
+        "avgRTT": "72.283",
+        "minRTT": "67.222",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218380",
+            "status": "success",
+            "longitude": "87.3029525"
+        },
+        "timestamp": "2025-02-21T19:33:06.255309787"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "115.519",
+        "avgRTT": "92.273",
+        "minRTT": "75.117",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218559",
+            "status": "success",
+            "longitude": "87.3029307"
+        },
+        "timestamp": "2025-02-21T19:53:54.711978982"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "115.360",
+        "avgRTT": "79.407",
+        "minRTT": "66.401",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218478",
+            "status": "success",
+            "longitude": "87.3029126"
+        },
+        "timestamp": "2025-02-21T20:15:09.003758464"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "117.199",
+        "avgRTT": "83.045",
+        "minRTT": "71.997",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218615",
+            "status": "success",
+            "longitude": "87.3029126"
+        },
+        "timestamp": "2025-02-21T20:35:10.456019841"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "110.104",
+        "avgRTT": "80.931",
+        "minRTT": "68.290",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218803",
+            "status": "success",
+            "longitude": "87.3028857"
+        },
+        "timestamp": "2025-02-21T20:54:19.862675210"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "163.758",
+        "avgRTT": "89.857",
+        "minRTT": "63.290",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218944",
+            "status": "success",
+            "longitude": "87.3028905"
+        },
+        "timestamp": "2025-02-21T21:15:33.435049247"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "267.492",
+        "avgRTT": "108.651",
+        "minRTT": "63.983",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219271",
+            "status": "success",
+            "longitude": "87.3029336"
+        },
+        "timestamp": "2025-02-21T21:31:10.839322896"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "73.867",
+        "avgRTT": "70.306",
+        "minRTT": "65.782",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219118",
+            "status": "success",
+            "longitude": "87.3029004"
+        },
+        "timestamp": "2025-02-21T21:56:24.349363884"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "78.294",
+        "avgRTT": "73.996",
+        "minRTT": "69.947",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218856",
+            "status": "success",
+            "longitude": "87.3028969"
+        },
+        "timestamp": "2025-02-21T22:15:25.230144032"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "134.690",
+        "avgRTT": "93.112",
+        "minRTT": "58.225",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219225",
+            "status": "success",
+            "longitude": "87.3029359"
+        },
+        "timestamp": "2025-02-21T22:32:52.600699152"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "78.317",
+        "avgRTT": "72.280",
+        "minRTT": "66.889",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219452",
+            "status": "success",
+            "longitude": "87.3029278"
+        },
+        "timestamp": "2025-02-21T22:54:44.500187997"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "278.444",
+        "avgRTT": "148.566",
+        "minRTT": "68.800",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219210",
+            "status": "success",
+            "longitude": "87.3028894"
+        },
+        "timestamp": "2025-02-21T23:12:26.127518751"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "262.266",
+        "avgRTT": "112.067",
+        "minRTT": "68.842",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.1000004",
+            "latitude": "22.3219100",
+            "status": "success",
+            "longitude": "87.3029249"
+        },
+        "timestamp": "2025-02-23T14:17:02.888637312"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "116.636",
+        "avgRTT": "81.978",
+        "minRTT": "70.764",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218451",
+            "status": "success",
+            "longitude": "87.3029426"
+        },
+        "timestamp": "2025-02-23T14:34:27.842925195"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "84.994",
+        "avgRTT": "74.686",
+        "minRTT": "68.335",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219309",
+            "status": "success",
+            "longitude": "87.3029311"
+        },
+        "timestamp": "2025-02-23T14:53:28.576543034"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.559",
+        "avgRTT": "73.381",
+        "minRTT": "69.838",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.1000004",
+            "latitude": "22.3219005",
+            "status": "success",
+            "longitude": "87.3029274"
+        },
+        "timestamp": "2025-02-23T15:13:49.873566032"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.690",
+        "avgRTT": "73.776",
+        "minRTT": "69.457",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219020",
+            "status": "success",
+            "longitude": "87.3029234"
+        },
+        "timestamp": "2025-02-23T15:34:31.475202387"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "110.923",
+        "avgRTT": "81.877",
+        "minRTT": "69.049",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218561",
+            "status": "success",
+            "longitude": "87.3029551"
+        },
+        "timestamp": "2025-02-23T15:54:39.561075691"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "115.567",
+        "avgRTT": "84.127",
+        "minRTT": "73.144",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218613",
+            "status": "success",
+            "longitude": "87.3029237"
+        },
+        "timestamp": "2025-02-23T16:14:41.680678485"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "106.322",
+        "avgRTT": "74.984",
+        "minRTT": "63.220",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218711",
+            "status": "success",
+            "longitude": "87.3028926"
+        },
+        "timestamp": "2025-02-23T16:32:45.556980973"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "114.138",
+        "avgRTT": "81.490",
+        "minRTT": "68.689",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219312",
+            "status": "success",
+            "longitude": "87.3029266"
+        },
+        "timestamp": "2025-02-23T16:55:46.358693012"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.140",
+        "avgRTT": "72.475",
+        "minRTT": "67.599",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218772",
+            "status": "success",
+            "longitude": "87.3029352"
+        },
+        "timestamp": "2025-02-23T17:15:53.790850329"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "80.901",
+        "avgRTT": "72.576",
+        "minRTT": "65.536",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218423",
+            "status": "success",
+            "longitude": "87.3028936"
+        },
+        "timestamp": "2025-02-23T17:34:56.807029327"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "110.782",
+        "avgRTT": "82.114",
+        "minRTT": "69.369",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218062",
+            "status": "success",
+            "longitude": "87.3029267"
+        },
+        "timestamp": "2025-02-23T17:52:35.567431779"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "106.180",
+        "avgRTT": "78.606",
+        "minRTT": "65.561",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218173",
+            "status": "success",
+            "longitude": "87.3029142"
+        },
+        "timestamp": "2025-02-23T18:12:13.191397518"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.452",
+        "avgRTT": "72.699",
+        "minRTT": "68.367",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218263",
+            "status": "success",
+            "longitude": "87.3028995"
+        },
+        "timestamp": "2025-02-23T18:35:24.967256085"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.816",
+        "avgRTT": "72.734",
+        "minRTT": "67.397",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219332",
+            "status": "success",
+            "longitude": "87.3029258"
+        },
+        "timestamp": "2025-02-23T18:50:57.604262814"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "198.231",
+        "avgRTT": "104.765",
+        "minRTT": "70.688",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218834",
+            "status": "success",
+            "longitude": "87.3029237"
+        },
+        "timestamp": "2025-02-23T19:14:07.661436608"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.249",
+        "avgRTT": "71.912",
+        "minRTT": "64.981",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218963",
+            "status": "success",
+            "longitude": "87.3029331"
+        },
+        "timestamp": "2025-02-23T19:33:01.062227268"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "236.444",
+        "avgRTT": "153.377",
+        "minRTT": "72.320",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3214041",
+            "status": "success",
+            "longitude": "87.3029864"
+        },
+        "timestamp": "2025-02-23T19:54:23.266135558"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "71.022",
+        "avgRTT": "65.301",
+        "minRTT": "60.860",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219190",
+            "status": "success",
+            "longitude": "87.3029347"
+        },
+        "timestamp": "2025-02-23T20:14:42.914942986"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "221.953",
+        "avgRTT": "156.844",
+        "minRTT": "102.548",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218242",
+            "status": "success",
+            "longitude": "87.3028659"
+        },
+        "timestamp": "2025-02-23T20:35:27.838768956"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "153.563",
+        "avgRTT": "90.575",
+        "minRTT": "67.995",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219410",
+            "status": "success",
+            "longitude": "87.3029320"
+        },
+        "timestamp": "2025-02-23T20:55:07.394365244"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.561",
+        "avgRTT": "72.111",
+        "minRTT": "67.757",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3217495",
+            "status": "success",
+            "longitude": "87.3028173"
+        },
+        "timestamp": "2025-02-23T21:15:06.262127076"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "80.917",
+        "avgRTT": "75.118",
+        "minRTT": "69.513",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218737",
+            "status": "success",
+            "longitude": "87.3029046"
+        },
+        "timestamp": "2025-02-23T21:35:30.502376021"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.446",
+        "avgRTT": "72.025",
+        "minRTT": "67.440",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218968",
+            "status": "success",
+            "longitude": "87.3029041"
+        },
+        "timestamp": "2025-02-23T21:54:29.044878838"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "281.685",
+        "avgRTT": "109.494",
+        "minRTT": "46.462",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218198",
+            "status": "success",
+            "longitude": "87.3028772"
+        },
+        "timestamp": "2025-02-23T22:09:35.450358231"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "138.031",
+        "avgRTT": "100.369",
+        "minRTT": "61.337",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219235",
+            "status": "success",
+            "longitude": "87.3029290"
+        },
+        "timestamp": "2025-02-23T22:28:58.743801489"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "188.462",
+        "avgRTT": "118.798",
+        "minRTT": "76.699",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218988",
+            "status": "success",
+            "longitude": "87.3029091"
+        },
+        "timestamp": "2025-02-23T22:52:12.247689414"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "69.501",
+        "avgRTT": "65.418",
+        "minRTT": "59.647",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219057",
+            "status": "success",
+            "longitude": "87.3029395"
+        },
+        "timestamp": "2025-02-23T23:10:45.132990850"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "87.518",
+        "avgRTT": "56.490",
+        "minRTT": "44.922",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219260",
+            "status": "success",
+            "longitude": "87.3029021"
+        },
+        "timestamp": "2025-02-23T23:29:35.048978687"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "91.532",
+        "avgRTT": "64.945",
+        "minRTT": "54.644",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219065",
+            "status": "success",
+            "longitude": "87.3029013"
+        },
+        "timestamp": "2025-02-23T23:48:08.021465441"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "111.104",
+        "avgRTT": "83.550",
+        "minRTT": "67.219",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219095",
+            "status": "success",
+            "longitude": "87.3029052"
+        },
+        "timestamp": "2025-02-24T00:13:16.057446713"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.373",
+        "avgRTT": "74.759",
+        "minRTT": "72.207",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219095",
+            "status": "success",
+            "longitude": "87.3028846"
+        },
+        "timestamp": "2025-02-24T00:33:39.396193647"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "108.097",
+        "avgRTT": "80.056",
+        "minRTT": "70.379",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218823",
+            "status": "success",
+            "longitude": "87.3028848"
+        },
+        "timestamp": "2025-02-24T00:52:39.578170351"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.704",
+        "avgRTT": "72.477",
+        "minRTT": "67.961",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218700",
+            "status": "success",
+            "longitude": "87.3029317"
+        },
+        "timestamp": "2025-02-24T01:12:19.424524346"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "217.458",
+        "avgRTT": "131.992",
+        "minRTT": "39.280",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.6000004",
+            "latitude": "22.3218585",
+            "status": "success",
+            "longitude": "87.3029452"
+        },
+        "timestamp": "2025-02-24T01:33:12.244394125"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.325",
+        "avgRTT": "72.883",
+        "minRTT": "67.891",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218844",
+            "status": "success",
+            "longitude": "87.3029396"
+        },
+        "timestamp": "2025-02-24T01:51:54.301337370"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "114.088",
+        "avgRTT": "79.997",
+        "minRTT": "66.420",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218776",
+            "status": "success",
+            "longitude": "87.3029545"
+        },
+        "timestamp": "2025-02-24T02:12:00.064881586"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.215",
+        "avgRTT": "72.716",
+        "minRTT": "68.875",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219093",
+            "status": "success",
+            "longitude": "87.3029564"
+        },
+        "timestamp": "2025-02-24T02:33:36.870111331"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "69.964",
+        "avgRTT": "67.850",
+        "minRTT": "65.974",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218430",
+            "status": "success",
+            "longitude": "87.3029607"
+        },
+        "timestamp": "2025-02-24T02:52:09.700554454"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.878",
+        "avgRTT": "72.751",
+        "minRTT": "69.625",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218328",
+            "status": "success",
+            "longitude": "87.3029466"
+        },
+        "timestamp": "2025-02-24T03:11:52.796197025"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.666",
+        "avgRTT": "70.074",
+        "minRTT": "62.494",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218464",
+            "status": "success",
+            "longitude": "87.3029346"
+        },
+        "timestamp": "2025-02-24T03:30:37.202679762"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "80.668",
+        "avgRTT": "68.958",
+        "minRTT": "60.859",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218372",
+            "status": "success",
+            "longitude": "87.3029368"
+        },
+        "timestamp": "2025-02-24T03:52:44.104684342"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "215.553",
+        "avgRTT": "119.369",
+        "minRTT": "51.011",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3218563",
+            "status": "success",
+            "longitude": "87.3029263"
+        },
+        "timestamp": "2025-02-24T04:13:23.941879363"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.259",
+        "avgRTT": "74.430",
+        "minRTT": "73.185",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218604",
+            "status": "success",
+            "longitude": "87.3029476"
+        },
+        "timestamp": "2025-02-24T04:32:42.200485841"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "89.166",
+        "avgRTT": "79.024",
+        "minRTT": "51.862",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219200",
+            "status": "success",
+            "longitude": "87.3029141"
+        },
+        "timestamp": "2025-02-24T04:53:23.705647096"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.605",
+        "avgRTT": "72.985",
+        "minRTT": "69.078",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219165",
+            "status": "success",
+            "longitude": "87.3029285"
+        },
+        "timestamp": "2025-02-24T05:12:59.930331967"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "111.770",
+        "avgRTT": "79.605",
+        "minRTT": "58.802",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.3000011",
+            "latitude": "22.3219187",
+            "status": "success",
+            "longitude": "87.3029434"
+        },
+        "timestamp": "2025-02-24T05:32:31.298129069"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "82.928",
+        "avgRTT": "69.621",
+        "minRTT": "45.963",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218795",
+            "status": "success",
+            "longitude": "87.3029401"
+        },
+        "timestamp": "2025-02-24T05:51:25.006651883"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "79.635",
+        "avgRTT": "76.566",
+        "minRTT": "73.297",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218711",
+            "status": "success",
+            "longitude": "87.3029250"
+        },
+        "timestamp": "2025-02-24T06:11:50.528148205"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "82.524",
+        "avgRTT": "73.440",
+        "minRTT": "66.778",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218728",
+            "status": "success",
+            "longitude": "87.3029335"
+        },
+        "timestamp": "2025-02-24T06:35:02.404778093"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "112.581",
+        "avgRTT": "80.734",
+        "minRTT": "69.393",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218593",
+            "status": "success",
+            "longitude": "87.3029092"
+        },
+        "timestamp": "2025-02-24T06:50:29.087477534"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.938",
+        "avgRTT": "74.915",
+        "minRTT": "70.585",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218479",
+            "status": "success",
+            "longitude": "87.3029133"
+        },
+        "timestamp": "2025-02-24T07:08:26.496842326"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.784",
+        "avgRTT": "73.277",
+        "minRTT": "68.493",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218608",
+            "status": "success",
+            "longitude": "87.3029200"
+        },
+        "timestamp": "2025-02-24T07:26:41.581303010"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "78.048",
+        "avgRTT": "74.365",
+        "minRTT": "68.040",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219026",
+            "status": "success",
+            "longitude": "87.3029383"
+        },
+        "timestamp": "2025-02-24T07:48:50.893505063"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.315",
+        "avgRTT": "67.876",
+        "minRTT": "51.185",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218654",
+            "status": "success",
+            "longitude": "87.3029380"
+        },
+        "timestamp": "2025-02-24T08:07:22.918796899"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "108.863",
+        "avgRTT": "83.158",
+        "minRTT": "70.448",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218971",
+            "status": "success",
+            "longitude": "87.3029316"
+        },
+        "timestamp": "2025-02-24T08:27:48.384381988"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.191",
+        "avgRTT": "72.527",
+        "minRTT": "68.831",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3218964",
+            "status": "success",
+            "longitude": "87.3029031"
+        },
+        "timestamp": "2025-02-24T08:47:33.058305924"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.254",
+        "avgRTT": "65.481",
+        "minRTT": "48.593",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219068",
+            "status": "success",
+            "longitude": "87.3028965"
+        },
+        "timestamp": "2025-02-24T09:08:35.896167350"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "96.560",
+        "avgRTT": "67.687",
+        "minRTT": "50.285",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219031",
+            "status": "success",
+            "longitude": "87.3028930"
+        },
+        "timestamp": "2025-02-24T09:26:38.184382292"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "83.687",
+        "avgRTT": "76.215",
+        "minRTT": "70.440",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219072",
+            "status": "success",
+            "longitude": "87.3028963"
+        },
+        "timestamp": "2025-02-24T09:47:39.945551335"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.338",
+        "avgRTT": "74.287",
+        "minRTT": "69.700",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219072",
+            "status": "success",
+            "longitude": "87.3029075"
+        },
+        "timestamp": "2025-02-24T10:07:23.959496291"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "75.921",
+        "avgRTT": "72.963",
+        "minRTT": "69.824",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.4000015",
+            "latitude": "22.3219215",
+            "status": "success",
+            "longitude": "87.3029300"
+        },
+        "timestamp": "2025-02-24T10:30:21.627391957"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "98.157",
+        "avgRTT": "78.236",
+        "minRTT": "68.470",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219179",
+            "status": "success",
+            "longitude": "87.3029081"
+        },
+        "timestamp": "2025-02-24T10:48:14.442632206"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "78.751",
+        "avgRTT": "70.793",
+        "minRTT": "65.614",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219128",
+            "status": "success",
+            "longitude": "87.3028979"
+        },
+        "timestamp": "2025-02-24T11:07:15.089141869"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "109.941",
+        "avgRTT": "76.592",
+        "minRTT": "66.372",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219177",
+            "status": "success",
+            "longitude": "87.3028870"
+        },
+        "timestamp": "2025-02-24T11:28:00.530913939"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "112.800",
+        "avgRTT": "82.488",
+        "minRTT": "71.088",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219233",
+            "status": "success",
+            "longitude": "87.3029058"
+        },
+        "timestamp": "2025-02-24T11:49:33.522511127"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "112.301",
+        "avgRTT": "81.278",
+        "minRTT": "70.181",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219023",
+            "status": "success",
+            "longitude": "87.3029028"
+        },
+        "timestamp": "2025-02-24T12:08:49.149734242"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "163.039",
+        "avgRTT": "93.302",
+        "minRTT": "72.378",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218789",
+            "status": "success",
+            "longitude": "87.3029303"
+        },
+        "timestamp": "2025-02-24T12:28:18.880988940"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "107.780",
+        "avgRTT": "80.371",
+        "minRTT": "70.620",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218708",
+            "status": "success",
+            "longitude": "87.3029219"
+        },
+        "timestamp": "2025-02-24T12:50:20.041590186"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "77.833",
+        "avgRTT": "75.028",
+        "minRTT": "70.803",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218561",
+            "status": "success",
+            "longitude": "87.3029225"
+        },
+        "timestamp": "2025-02-24T13:08:30.620568064"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "109.649",
+        "avgRTT": "85.523",
+        "minRTT": "78.675",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218510",
+            "status": "success",
+            "longitude": "87.3029278"
+        },
+        "timestamp": "2025-02-24T13:27:08.028866642"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "83.813",
+        "avgRTT": "72.657",
+        "minRTT": "68.468",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219135",
+            "status": "success",
+            "longitude": "87.3029212"
+        },
+        "timestamp": "2025-02-24T13:48:06.706378115"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "121.955",
+        "avgRTT": "100.983",
+        "minRTT": "75.344",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218663",
+            "status": "success",
+            "longitude": "87.3028918"
+        },
+        "timestamp": "2025-02-24T14:07:54.544610854"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "76.021",
+        "avgRTT": "72.680",
+        "minRTT": "69.601",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219064",
+            "status": "success",
+            "longitude": "87.3029204"
+        },
+        "timestamp": "2025-02-24T14:26:50.249938539"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "225.372",
+        "avgRTT": "126.908",
+        "minRTT": "45.008",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.8000011",
+            "latitude": "22.3218672",
+            "status": "success",
+            "longitude": "87.3029201"
+        },
+        "timestamp": "2025-02-24T14:48:55.215942060"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "155.299",
+        "avgRTT": "103.904",
+        "minRTT": "69.317",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219099",
+            "status": "success",
+            "longitude": "87.3029267"
+        },
+        "timestamp": "2025-02-24T15:07:17.363044818"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "117.797",
+        "avgRTT": "91.427",
+        "minRTT": "74.480",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218799",
+            "status": "success",
+            "longitude": "87.3029321"
+        },
+        "timestamp": "2025-02-24T15:30:23.842261861"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "114.019",
+        "avgRTT": "81.587",
+        "minRTT": "71.028",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219093",
+            "status": "success",
+            "longitude": "87.3029249"
+        },
+        "timestamp": "2025-02-24T15:47:38.557371854"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "108.005",
+        "avgRTT": "80.379",
+        "minRTT": "69.642",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218786",
+            "status": "success",
+            "longitude": "87.3028890"
+        },
+        "timestamp": "2025-02-24T16:08:51.832674094"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "186.200",
+        "avgRTT": "117.884",
+        "minRTT": "71.264",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218658",
+            "status": "success",
+            "longitude": "87.3029026"
+        },
+        "timestamp": "2025-02-24T16:31:09.574331805"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "236.535",
+        "avgRTT": "152.431",
+        "minRTT": "67.958",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219155",
+            "status": "success",
+            "longitude": "87.3029105"
+        },
+        "timestamp": "2025-02-24T16:48:53.161891940"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "225.783",
+        "avgRTT": "127.560",
+        "minRTT": "59.490",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219210",
+            "status": "success",
+            "longitude": "87.3029182"
+        },
+        "timestamp": "2025-02-24T17:12:44.408907524"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "276.487",
+        "avgRTT": "177.727",
+        "minRTT": "58.101",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218759",
+            "status": "success",
+            "longitude": "87.3029212"
+        },
+        "timestamp": "2025-02-24T17:27:45.845165957"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "128.090",
+        "avgRTT": "75.085",
+        "minRTT": "41.348",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.8000011",
+            "latitude": "22.3218914",
+            "status": "success",
+            "longitude": "87.3029201"
+        },
+        "timestamp": "2025-02-24T17:51:22.821134561"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "272.886",
+        "avgRTT": "161.247",
+        "minRTT": "45.696",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.8000011",
+            "latitude": "22.3219007",
+            "status": "success",
+            "longitude": "87.3029245"
+        },
+        "timestamp": "2025-02-24T18:07:44.457689451"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "233.158",
+        "avgRTT": "153.038",
+        "minRTT": "75.070",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219137",
+            "status": "success",
+            "longitude": "87.3029114"
+        },
+        "timestamp": "2025-02-24T18:27:36.590452339"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "191.400",
+        "avgRTT": "133.187",
+        "minRTT": "53.002",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218668",
+            "status": "success",
+            "longitude": "87.3029086"
+        },
+        "timestamp": "2025-02-24T18:50:42.906510129"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "214.731",
+        "avgRTT": "111.454",
+        "minRTT": "67.709",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.8000011",
+            "latitude": "22.3218617",
+            "status": "success",
+            "longitude": "87.3029577"
+        },
+        "timestamp": "2025-02-24T19:10:05.699780963"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "161.310",
+        "avgRTT": "120.717",
+        "minRTT": "61.559",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.8000011",
+            "latitude": "22.3218636",
+            "status": "success",
+            "longitude": "87.3029276"
+        },
+        "timestamp": "2025-02-24T19:24:46.023732099"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "275.124",
+        "avgRTT": "182.881",
+        "minRTT": "70.371",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218373",
+            "status": "success",
+            "longitude": "87.3029298"
+        },
+        "timestamp": "2025-02-24T19:47:04.379463939"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "195.668",
+        "avgRTT": "124.638",
+        "minRTT": "44.714",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3219130",
+            "status": "success",
+            "longitude": "87.3029143"
+        },
+        "timestamp": "2025-02-24T20:06:26.782760939"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "277.067",
+        "avgRTT": "195.406",
+        "minRTT": "117.451",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218654",
+            "status": "success",
+            "longitude": "87.3029068"
+        },
+        "timestamp": "2025-02-24T20:28:49.357389438"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "191.564",
+        "avgRTT": "123.242",
+        "minRTT": "77.397",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218538",
+            "status": "success",
+            "longitude": "87.3029037"
+        },
+        "timestamp": "2025-02-24T20:48:00.130824496"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "78.032",
+        "avgRTT": "73.023",
+        "minRTT": "67.452",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218893",
+            "status": "success",
+            "longitude": "87.3029467"
+        },
+        "timestamp": "2025-02-24T21:07:40.483496251"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "80.434",
+        "avgRTT": "72.686",
+        "minRTT": "64.072",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218961",
+            "status": "success",
+            "longitude": "87.3029339"
+        },
+        "timestamp": "2025-02-24T21:27:53.220423075"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "358.855",
+        "avgRTT": "201.974",
+        "minRTT": "101.521",
+        "avgTTL": 52
+    }
+}
+{
+    "metadata": {
+        "location": {
+            "altitude": "20.7000008",
+            "latitude": "22.3218968",
+            "status": "success",
+            "longitude": "87.3029010"
+        },
+        "timestamp": "2025-02-27T14:38:14.814098042"
+    },
+    "launchData": {
+        "error": "Expected condition failed: waiting for visibility of element located by By.xpath: //android.widget.FrameLayout[@content-desc=\"Chats\"] (tried for 60 second(s) with 500 milliseconds interval)",
+        "status": "failed"
+    },
+    "pingData": {
+        "maxRTT": "312.113",
+        "avgRTT": "136.637",
+        "minRTT": "73.683",
+        "avgTTL": 52
+    }
+}

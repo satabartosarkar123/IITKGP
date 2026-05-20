@@ -1,0 +1,100 @@
+#!/bin/bash
+
+# Check for required arguments
+if [ $# -ne 3 ]; then
+    echo "Usage: $0 <app_package_name> <capture_duration_in_seconds> <timestamp>"
+    exit 1
+fi
+
+# Variables
+APP_PACKAGE="$1"
+DURATION="$2"
+OUTPUT_DIR="/home/jetson/5G_test_workspace/5GTestApp/CapturedPackets/Youtube"
+MOBILE_PCAP="/storage/emulated/0/Download/full_capture.pcap"
+mkdir -p "$OUTPUT_DIR"
+
+# Generate timestamp
+TIMESTAMP="$3"
+RUN_DIR="$OUTPUT_DIR/$TIMESTAMP"
+mkdir -p "$RUN_DIR"
+
+# Define file paths
+FULL_PCAP="$RUN_DIR/full_capture.pcap"
+YOUTUBE_IPS_FILE="$RUN_DIR/youtube_ips.txt"
+FILTERED_PCAP="$RUN_DIR/filtered_capture.pcap"
+METADATA_FILE="$RUN_DIR/run_metadata.txt"
+
+# Handle cleanup on exit
+cleanup() {
+    echo "[*] Cleaning up..."
+    adb shell rm -f "$MOBILE_PCAP"
+    kill $EXTRACT_IPS_PID 2>/dev/null
+    exit 1
+}
+trap cleanup INT TERM
+
+# Start tcpdump on Android
+echo "[*] Starting tcpdump on Android for $DURATION seconds..."
+adb shell su -c "tcpdump -i any -s 0 -w $MOBILE_PCAP" &
+TCPDUMP_PID=$!
+
+# Ensure tcpdump started successfully
+if ! kill -0 $TCPDUMP_PID 2>/dev/null; then
+    echo "[!] Failed to start tcpdump on Android. Exiting."
+    exit 1
+fi
+
+# Function to extract YouTube CDN IPs
+extract_ips() {
+    while kill -0 $TCPDUMP_PID 2>/dev/null; do
+        adb shell su -c "netstat -tunp | grep $APP_PACKAGE" | \
+        awk '{print $5}' | \
+        sed -E -e 's/:::([0-9]+)$/::/' -e 's/::([0-9]+)$/::/' -e 's/:([0-9]+)$//' | \
+        awk 'NF' | sort -u >> "$YOUTUBE_IPS_FILE"
+        sleep 10
+    done
+}
+
+# Start IP extraction
+extract_ips &
+EXTRACT_IPS_PID=$!
+
+# Wait for capture duration
+sleep "$DURATION"
+
+# Stop tcpdump and IP extraction
+adb shell su -c "killall tcpdump"
+kill $EXTRACT_IPS_PID
+
+# Pull PCAP from Android and clean up mobile storage
+adb pull "$MOBILE_PCAP" "$FULL_PCAP"
+adb shell rm -f "$MOBILE_PCAP"
+
+# Remove duplicate IPs
+awk '!seen[$0]++' "$YOUTUBE_IPS_FILE" > "$RUN_DIR/youtube_ips_filtered.txt"
+mv "$RUN_DIR/youtube_ips_filtered.txt" "$YOUTUBE_IPS_FILE"
+
+# Generate tcpdump filter expression
+FILTER_EXPR=$(awk '{print "host "$1" or"}' "$YOUTUBE_IPS_FILE" | sed '$s/ or$//')
+
+# Filter captured packets
+if [ -n "$FILTER_EXPR" ]; then
+    sudo tcpdump -r "$FULL_PCAP" $FILTER_EXPR -w "$FILTERED_PCAP"
+    echo "[*] Filtered capture saved to $FILTERED_PCAP"
+else
+    echo "[!] No YouTube traffic detected!"
+fi
+
+# Store metadata
+cat <<EOF > "$METADATA_FILE"
+App Package: $APP_PACKAGE
+Capture Duration: $DURATION seconds
+Capture Time: $TIMESTAMP
+EOF
+
+# Create tarball and clean up
+TARBALL="$RUN_DIR.tar.gz"
+tar -czf "$TARBALL" -C "$OUTPUT_DIR" "$TIMESTAMP"
+rm -rf "$RUN_DIR"
+
+echo "[*] Archived results to $TARBALL"

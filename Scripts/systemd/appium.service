@@ -1,0 +1,18 @@
+[Unit]
+Description=Appium Server
+After=network.target
+
+[Service]
+ExecStart=/home/jetson/.nvm/versions/node/v20.15.1/bin/node /home/jetson/.nvm/versions/node/v20.15.1/bin/appium
+Restart=always
+User=jetson
+Environment=APPIUM_HOME=/home/jetson
+Environment=HOME=/home/jetson
+Environment=ANDROID_HOME=/home/jetson/Android/Sdk
+Environment=JAVA_HOME=/usr/lib/jvm/java-21-openjdk-arm64
+Environment=PATH=/home/jetson/Android/Sdk/platform-tools:=/usr/lib/jvm/java-21-openjdk-arm64/bin:/home/jetson/.nvm/versions/node/v20.15.1/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+# Environment=DISPLAY=:0
+
+[Install]
+WantedBy=multi-user.target

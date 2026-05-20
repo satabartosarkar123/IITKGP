@@ -1,0 +1,48 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 23, Failures: 4, Errors: 0, Skipped: 10, Time elapsed: 406.366 s <<< FAILURE! - in TestSuite
+getNetworkParameters(appTests.NetworkCellInfoLiteTest)  Time elapsed: 55.264 s  <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.wilysis.cellinfo.Arxikh, appPackage: com.wilysis.cellinfolite, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 101bbee2-5488-4523-9f06-f4832b21294c
+*** Element info: {Using=id, value=com.wilysis.cellinfolite:id/download_tv}
+	at appTests.NetworkCellInfoLiteTest.getNetworkParameters(NetworkCellInfoLiteTest.java:67)
+
+sendPing(appTests.YoutubeTest)  Time elapsed: 56.556 s  <<< FAILURE!
+org.json.JSONException: JSON does not allow non-finite numbers.
+	at appTests.YoutubeTest.sendPing(YoutubeTest.java:32)
+
+searchProduct(appTests.AmazonTest)  Time elapsed: 63.36 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.AndroidUIAutomator: new UiSelector().textContains("Prime"); (tried for 60 second(s) with 500 milliseconds interval)
+	at appTests.AmazonTest.searchProduct(AmazonTest.java:81)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.amazon.mShop.android.ho..., appPackage: in.amazon.mShop.android.sho..., autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.amazon.mShop.android.ho..., appPackage: in.amazon.mShop.android.sho..., autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: c1a1372e-f165-4650-ae92-33e5ca0e8f69
+*** Element info: {Using=-android uiautomator, value=new UiSelector().textContains("Prime");}
+	at appTests.AmazonTest.searchProduct(AmazonTest.java:81)
+
+savePreviousLogs(appTests.NetMonitorLogs)  Time elapsed: 130.237 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: android:id/button1 (tried for 120 second(s) with 500 milliseconds interval)
+	at appTests.NetMonitorLogs.savePreviousLogs(NetMonitorLogs.java:96)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'nano', ip: '127.0.1.1', os.name: 'Linux', os.arch: 'aarch64', os.version: '4.9.253', java.version: '21.0.6'
+Driver info: io.appium.java_client.android.AndroidDriver
+Capabilities {appActivity: com.parizene.netmonitor.ui...., appPackage: com.parizene.netmonitor, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, databaseEnabled: false, desired: {appActivity: com.parizene.netmonitor.ui...., appPackage: com.parizene.netmonitor, autoAcceptAlerts: true, autoGrantPermissions: true, automationName: UiAutomator2, deviceName: OnePlus 12R, forceAppLaunch: true, fullReset: false, noReset: true, platformName: android, platformVersion: 14, udid: d3f6c9de}, deviceApiLevel: 34, deviceManufacturer: OnePlus, deviceModel: CPH2585, deviceName: d3f6c9de, deviceScreenDensity: 480, deviceScreenSize: 1080x2376, deviceUDID: d3f6c9de, forceAppLaunch: true, fullReset: false, javascriptEnabled: true, locationContextEnabled: false, networkConnectionEnabled: true, noReset: true, pixelRatio: 3, platform: LINUX, platformName: Android, platformVersion: 14, statBarHeight: 120, takesScreenshot: true, udid: d3f6c9de, viewportRect: {height: 2256, left: 0, top: 120, width: 1080}, warnings: {}, webStorageEnabled: false}
+Session ID: 6513df83-1fe3-47e0-a835-05679c42b9f3
+*** Element info: {Using=id, value=android:id/button1}
+	at appTests.NetMonitorLogs.savePreviousLogs(NetMonitorLogs.java:96)
+

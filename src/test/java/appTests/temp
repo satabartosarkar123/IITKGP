@@ -1,0 +1,96 @@
+public void startBufferingPolling() {
+        ExecutorService executor = Executors.newSingleThreadExecutor();
+        executor.submit(() -> {
+            while (isPlaying) {
+                try {
+                    boolean buffering = isBuffering();
+                    if (buffering) {
+                        System.out.println("Buffering detected...");
+                        testResults.put("buffering", "true");
+                    } else {
+                        testResults.put("buffering", "false");
+                    }
+                    Thread.sleep(1000); // Adjust polling interval as needed
+                } catch (Exception e) {
+                    System.out.println("Error in polling buffering: " + e.getMessage());
+                }
+            }
+        });
+    }
+
+
+public boolean isBuffering() {
+        try {
+            return driver.findElement(By.xpath("//android.widget.ProgressBar[@resource-id='com.google.android.youtube:id/player_loading_view_thin']")).isDisplayed();
+        } catch (Exception e) {
+            return false; // If element not found, assume no buffering
+        }
+    }
+
+
+
+catch (NoSuchElementException e) {
+                if (bufferingDetected) {
+                    long endTime = System.currentTimeMillis();
+                    bufferingIntervals.add(new long[]{startTime, endTime});
+                    System.out.println("Buffering ended. Duration: " + (endTime - startTime) / 1000.0 + " seconds");
+                    bufferingDetected = false;
+                }
+            }
+            try {
+                Thread.sleep(pollingInterval * 1000);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                break;
+            }
+
+
+
+if (bufferingIcon.isDisplayed()) {
+                    if (!bufferingDetected) {
+                        bufferingDetected = true;
+                        startTime = System.currentTimeMillis();
+                        System.out.println("Buffering started at: " + startTime);
+                    }
+                }
+                
+                
+                
+public void startBufferingPolling() {
+        ExecutorService executor = Executors.newSingleThreadExecutor();
+        executor.submit(() -> {
+        	int pollingInterval= 1;
+        	int testTime = 300;
+        	boolean bufferingDetected = false;
+        	int ctr = 0;
+        	
+            for(int i = 0; i<testTime/pollingInterval; i++) {
+            	boolean buffering = isBuffering();
+            	if (buffering) {
+            		if (!bufferingDetected) {
+            			bufferingDetected = true;
+            			startTime = System.currentTimeMillis();
+            			System.out.println("Buffering started at: " + startTime);
+            		} else {
+            			ctr++;
+            		}
+            	} else {
+            		if(bufferingDetected) {
+            			ctr++;
+            			long endTime = System.currentTimeMillis();
+            			System.out.println("Buffering ended. Duration: " + (endTime - startTime) / 1000.0 + " seconds");
+            			bufferingDetected = false;    
+            			ctr = 0;
+            		}
+            		
+            	}
+                 
+                try {
+                    Thread.sleep(pollingInterval * 1000);
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                    break;
+                }
+            }
+        });
+    }            
