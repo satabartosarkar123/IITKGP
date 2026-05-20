@@ -1,0 +1,1 @@
+This project is built to capture physical, network, transport, and application layers data with geo and timestamp tagged for two versatile applications- the AMAZON app and the YOUTUBE app for Android mobile phone , operating in the callular network coverage of semi-urban area of India.
